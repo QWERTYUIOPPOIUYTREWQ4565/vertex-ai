@@ -29,7 +29,7 @@ export const login = async (req,res) => {
             userId:user._id,
             email:user.email,
             avatar:user.avatar
-        }),"EX",7*24*60*60)
+        }),"EX",7*24*60*60) 
 
         res.cookie("session",sessionId,{  // cookie
             httpOnly:true,
